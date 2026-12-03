@@ -1,6 +1,6 @@
 ### hey, i'm srijit
 
-2nd year ECE at the University of Toronto and [Schulich Leader Scholar](https://www.schulichleaders.com/).
+3rd year ECE at the University of Toronto and [Schulich Leader Scholar](https://www.schulichleaders.com/).
 
 **currently:**
 - Research @ Stanford AI Lab
